@@ -35,7 +35,7 @@ jobs:
       uses: android-actions/setup-android@v3
       
     - name: Cache Gradle packages
-      uses: actions/cache@v3
+      uses: actions/cache@v6
       with:
         path: |
           ~/.gradle/caches
@@ -97,7 +97,7 @@ jobs:
         sudo udevadm trigger --name-match=kvm
         
     - name: AVD cache
-      uses: actions/cache@v3
+      uses: actions/cache@v6
       id: avd-cache
       with:
         path: |
@@ -188,7 +188,7 @@ jobs:
       uses: android-actions/setup-android@v3
       
     - name: Cache Gradle packages
-      uses: actions/cache@v3
+      uses: actions/cache@v6
       with:
         path: |
           ~/.gradle/caches
